@@ -5454,3 +5454,23 @@ span.save_bg_color {
   position: relative;
   z-index: 9999;
 }
+/* ===== Red urgency bar sizes ===== */
+/* "CHRISTMAS SALE ENDS IN:" text */
+body .last_chance_bar .last_chance_bar__title {
+  font-size: 16px !important;
+}
+/* Countdown numbers (23 : 54 : 34) */
+body .last_chance_bar .last_chance_bar__inner > div span {
+  font-size: 18px !important;
+}
+/* HR / MIN / SEC labels */
+body .last_chance_bar .last_chance_bar__inner * {
+  font-size: 11px !important;
+}
+
+/* Phones */
+@media (max-width: 749px) {
+  body .last_chance_bar .last_chance_bar__title { font-size: 12px !important; }
+  body .last_chance_bar .last_chance_bar__inner > div span { font-size: 15px !important; }
+  body .last_chance_bar .last_chance_bar__inner * { font-size: 9px !important; }
+}
